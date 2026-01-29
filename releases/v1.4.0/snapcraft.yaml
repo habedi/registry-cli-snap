@@ -66,10 +66,10 @@ parts:
       FILENAME_BASE=""
       case "$ARCH" in
         amd64)
-          FILENAME_BASE="mcp-publisher_${VERSION}_linux_amd64"
+          FILENAME_BASE="mcp-publisher_linux_amd64"
           ;;
         arm64)
-          FILENAME_BASE="mcp-publisher_${VERSION}_linux_arm64"
+          FILENAME_BASE="mcp-publisher_linux_arm64"
           ;;
         *)
           echo "Unsupported architecture: $ARCH" >&2
